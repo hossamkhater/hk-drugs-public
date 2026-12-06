@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.hkpharmacy.guide",
+        "sha256_cert_fingerprints": ["D4:43:4D:39:40:67:82:45:64:7E:91:8C:D2:A2:0C:D9:32:DE:F7:AA:50:37:24:CE:77:B3:C0:B9:9E:03:DC:DE"]
+      }
+    }]
